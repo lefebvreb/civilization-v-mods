@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="e8605e30-c075-4b1c-af3a-e60c00750b96" version="1">
+  <Properties>
+    <Name>Ultimate Weapon</Name>
+    <Teaser>Teaser</Teaser>
+    <Description>Description</Description>
+    <Authors>Benjamin Lefebvre</Authors>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>0</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>1</ReloadUnitSystem>
+  </Properties>
+  <Dependencies/>
+  <References/>
+  <Blocks/>
+  <Files>
+    <File md5="88FB1022B155A2424DCA15CBF89B804C" import="1">Atlases/MSFIconAtlas128.dds</File>
+    <File md5="40018563A7B2F90C3169E924851A1162" import="1">Atlases/MSFIconAtlas214.dds</File>
+    <File md5="336FF6BE1A76A09444B48FC600FF7D40" import="1">Atlases/MSFIconAtlas256.dds</File>
+    <File md5="CEF15EF0DB537BC77D148201B7507660" import="1">Atlases/MSFIconAtlas32.dds</File>
+    <File md5="D5C23FC1222CE7A0388DE38D4DDDB0BA" import="1">Atlases/MSFIconAtlas45.dds</File>
+    <File md5="3AB9CA5C1AF8DE3D989740AD303B8131" import="1">Atlases/MSFIconAtlas64.dds</File>
+    <File md5="9D8265A9428C920AA5DA5F510F35F885" import="1">Atlases/MSFIconAtlas80.dds</File>
+    
+    <File md5="ED097A8A40D60379F1CCE9C7536E8E67" import="1">MetalGearUnit/4x4black.dds</File>
+    <File md5="45F23434FA64466BB838E672C61DBD3D" import="1">MetalGearUnit/metalgear.fxsxml</File>
+    <File md5="74A6DA2DEDA9FFC57FC2ADC9BD777AA5" import="1">MetalGearUnit/metalgear.gr2</File>
+    <File md5="93398DAE5F6EB8E061E7B40FADE720C1" import="1">MetalGearUnit/VV_metalgear.dds</File>
+
+    <File md5="2AEA301E94AAA61B63037A6839401707" import="0">script.lua</File>
+    <File md5="2AEA301E94AAA61B63037A6839401707" import="0">missile.xml</File>
+    <File md5="2AEA301E94AAA61B63037A6839401707" import="0">replace.sql</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>missile.xml</UpdateDatabase>
+      <UpdateDatabase>replace.sql</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="InGameUIAddin" file="script.lua">
+      <Name>Giant Death Robot - Scripting</Name>
+      <Description></Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

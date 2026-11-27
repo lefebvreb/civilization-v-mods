@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+    <SpecialUnits>
+		<Row>
+			<Type>SPECIALUNIT_GDR_MISSILE</Type>
+			<Description></Description>
+			<Valid>true</Valid>
+			<CityLoad>false</CityLoad>
+		</Row>
+	</SpecialUnits>
+
+	<UnitClasses>
+		<Row>
+			<Type>UNITCLASS_GDR_MISSILE</Type>
+			<Description>TXT_KEY_UNIT_NUCLEAR_MISSILE</Description>
+			<DefaultUnit>UNIT_GDR_MISSILE</DefaultUnit>
+		</Row>
+	</UnitClasses>
+
+	<Units>
+		<Row>
+			<Class>UNITCLASS_GDR_MISSILE</Class>
+			<Type>UNIT_GDR_MISSILE</Type>
+			<Moves>2</Moves>
+			<Immobile>true</Immobile>
+			<Range>110</Range>
+			<Special>SPECIALUNIT_GDR_MISSILE</Special>
+			<Domain>DOMAIN_AIR</Domain>
+			<DefaultUnitAI>UNITAI_ICBM</DefaultUnitAI>
+			<Description>TXT_KEY_UNIT_NUCLEAR_MISSILE</Description>
+			<Civilopedia></Civilopedia>
+			<Strategy></Strategy>
+			<Help>TXT_KEY_UNIT_HELP_NUCLEAR_MISSILE</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<Mechanized>true</Mechanized>
+			<Suicide>true</Suicide>
+			<AdvancedStartCost>80</AdvancedStartCost>
+			<NukeDamageLevel>2</NukeDamageLevel>
+			<RangedCombatLimit>100</RangedCombatLimit>
+			<CombatLimit>0</CombatLimit>
+			<XPValueDefense>2</XPValueDefense>
+			<UnitArtInfo>ART_DEF_UNIT_NUCLEAR_MISSILE</UnitArtInfo>
+			<UnitFlagIconOffset>82</UnitFlagIconOffset>
+			<IconAtlas>UNIT_ATLAS_2</IconAtlas>
+			<PortraitIndex>35</PortraitIndex>
+			<MoveRate>AIR_REBASE</MoveRate>
+		</Row>
+	</Units>
+
+	<UnitPromotions>
+		<Row>
+			<Type>PROMOTION_NUKE_IMMUNE</Type>
+			<Description>Nuke immune</Description>
+			<Help>Nuke immune</Help>
+			<Sound>AS2D_IF_LEVELUP</Sound>
+			<NukeImmune>true</NukeImmune>
+			<PortraitIndex>58</PortraitIndex>
+			<IconAtlas>ABILITY_ATLAS</IconAtlas>
+			<PediaType>PEDIA_ATTRIBUTES</PediaType>
+			<PediaEntry>Nuke Immune</PediaEntry>
+		</Row>
+	</UnitPromotions>
+	
+	<Unit_FreePromotions>
+		<Row>
+			<UnitType>UNIT_MECH</UnitType>
+			<PromotionType>PROMOTION_NUKE_IMMUNE</PromotionType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_GDR_MISSILE</UnitType>
+			<PromotionType>PROMOTION_NUKE_IMMUNE</PromotionType>
+		</Row>
+	</Unit_FreePromotions>
+</GameData>
