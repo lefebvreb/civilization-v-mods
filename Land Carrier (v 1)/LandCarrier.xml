@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<UnitClasses>
+		<Row>
+			<Type>UNITCLASS_LAND_CARRIER</Type>
+			<Description>Land Carrier</Description>
+			<DefaultUnit>UNIT_LAND_CARRIER</DefaultUnit>
+		</Row>
+	</UnitClasses>
+	<Units>
+		<Row>
+			<Type>UNIT_LAND_CARRIER</Type>
+			<Class>UNITCLASS_LAND_CARRIER</Class>
+			<PrereqTech>TECH_ELECTRONICS</PrereqTech>
+			<ObsoleteTech></ObsoleteTech>
+			<Combat>40</Combat>
+			<Cost>375</Cost>
+			<Moves>4</Moves>
+			<CombatClass>UNITCOMBAT_ARMOR</CombatClass>
+			<Domain>DOMAIN_LAND</Domain>
+			<DefaultUnitAI>UNITAI_FAST_ATTACK</DefaultUnitAI>
+			<Description>Land Carrier</Description>
+			<Civilopedia>Act as a carrier, but on land.</Civilopedia>
+			<Strategy>Can carry every air units and missiles.</Strategy>
+			<Help>Act as a carrier, but on land.</Help>
+			<MilitarySupport>true</MilitarySupport>
+			<MilitaryProduction>true</MilitaryProduction>
+			<Pillage>false</Pillage>
+			<IgnoreBuildingDefense>true</IgnoreBuildingDefense>
+			<Mechanized>true</Mechanized>
+			<DomainCargo>DOMAIN_AIR</DomainCargo>
+			<XPValueAttack>3</XPValueAttack>
+			<XPValueDefense>3</XPValueDefense>
+			<UnitArtInfo>ART_DEF_UNIT_SMOKEY_LANDSHIP_LEVEL_3</UnitArtInfo>
+			<MoveRate>WHEELED</MoveRate>
+			<UnitFlagIconOffset>5</UnitFlagIconOffset>
+			<UnitFlagAtlas>EXPANSION_SCEN_UNIT_FLAG_ATLAS</UnitFlagAtlas>
+			<PortraitIndex>5</PortraitIndex>
+			<IconAtlas>EXPANSION_SCEN_UNIT_ATLAS</IconAtlas>
+		</Row>
+	</Units>
+	<Unit_AITypes>
+		<Row>
+			<UnitType>UNIT_LAND_CARRIER</UnitType>
+			<UnitAIType>UNITAI_DEFENSE</UnitAIType>
+		</Row>
+		<Row>
+			<UnitType>UNIT_LAND_CARRIER</UnitType>
+			<UnitAIType>UNITAI_FAST_ATTACK</UnitAIType>
+		</Row>
+	</Unit_AITypes>
+	<Unit_ClassUpgrades>
+		<Row>
+			<UnitType>UNIT_LAND_CARRIER</UnitType>
+			<UnitClassType>UNITCLASS_MODERN_ARMOR</UnitClassType>
+		</Row>
+	</Unit_ClassUpgrades>
+	<Unit_Flavors>
+	    <Row>
+            <UnitType>UNIT_LAND_CARRIER</UnitType>
+            <FlavorType>FLAVOR_AIR_CARRIER</FlavorType>
+            <Flavor>40</Flavor>
+        </Row>
+		<Row>
+			<UnitType>UNIT_LAND_CARRIER</UnitType>
+			<FlavorType>FLAVOR_OFFENSE</FlavorType>
+			<Flavor>12</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_LAND_CARRIER</UnitType>
+			<FlavorType>FLAVOR_DEFENSE</FlavorType>
+			<Flavor>6</Flavor>
+		</Row>
+		<Row>
+			<UnitType>UNIT_LAND_CARRIER</UnitType>
+			<FlavorType>FLAVOR_MOBILE</FlavorType>
+			<Flavor>10</Flavor>
+		</Row>
+	</Unit_Flavors>
+	<Unit_FreePromotions>
+    <Row>
+      <UnitType>UNIT_LAND_CARRIER</UnitType>
+      <PromotionType>PROMOTION_ONLY_DEFENSIVE</PromotionType>
+    </Row>
+    <Row>
+      <UnitType>UNIT_LAND_CARRIER</UnitType>
+      <PromotionType>PROMOTION_CARGO_III</PromotionType>
+    </Row>
+	<Row>
+	  <UnitType>UNIT_LAND_CARRIER</UnitType>
+	  <PromotionType>PROMOTION_NO_DEFENSIVE_BONUSES</PromotionType>
+	</Row>	
+	</Unit_FreePromotions>
+	<UnitGameplay2DScripts>
+		<Row UnitType="UNIT_LAND_CARRIER">
+			<SelectionSound>AS2D_SELECT_TANK</SelectionSound>
+			<FirstSelectionSound>AS2D_BIRTH_TANK</FirstSelectionSound>
+		</Row>
+	</UnitGameplay2DScripts>
+</GameData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <Builds>
+    <Row>
+      <Type>BUILD_ISLAND</Type>
+      <PrereqTech>TECH_ENGINEERING</PrereqTech>
+      <Time>700</Time>
+      <ImprovementType>IMPROVEMENT_ISLAND</ImprovementType>
+      <Description>Construct an island</Description>
+      <Help>Allow to walk on water.</Help>
+      <Recommendation>It will improve the Defense of any military unit stationed in this tile by 25%.</Recommendation>
+      <EntityEvent>ENTITY_EVENT_BUILD</EntityEvent>
+      <HotKey>KB_F</HotKey>
+	  <Water>true</Water>
+	  <CanBeEmbarked>true</CanBeEmbarked>
+      <OrderPriority>1</OrderPriority>
+      <AltDown>1</AltDown>
+      <IconIndex>12</IconIndex>
+      <IconAtlas>UNIT_ACTION_ATLAS</IconAtlas>
+    </Row>
+  </Builds>
+
+  <Unit_Builds>
+    <Row>
+      <UnitType>UNIT_WORKER</UnitType>
+      <BuildType>BUILD_ISLAND</BuildType>
+    </Row>
+  </Unit_Builds>
+</GameData>

@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="05e9274f-3550-4395-817c-a74987db37a8" version="1">
+  <Properties>
+    <Name>Improvement - Island</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Add a new improvement</Teaser>
+    <Description>Add a new improvement, island. Building it allow your units to walk on water.</Description>
+    <Authors>Benjamin Lefebvre</Authors>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>0</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>0</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>0</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="7E9BC0C598A6BC9D7C9A9B9D782138DC" import="0">XML/BuildIsland.xml</File>
+    <File md5="7B5DE21EC71487731DC41F40C28BCC2E" import="0">XML/ImprovementIsland.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>XML/BuildIsland.xml</UpdateDatabase>
+      <UpdateDatabase>XML/ImprovementIsland.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+</Mod>

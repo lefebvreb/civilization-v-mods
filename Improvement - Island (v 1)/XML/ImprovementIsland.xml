@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <Improvements>
+    <Row>
+      <Type>IMPROVEMENT_ISLAND</Type>
+      <Description>Island</Description>
+      <Civilopedia>An island is a special improvement that doesn't increase a hex's productivity or provide access to a resource. Instead, an island improves a hex's defensive bonus by 25% for units stationed in that hex. However, they do not provide a defensive bonus to units in enemy territory. Moreover, islands allow to walk on water.</Civilopedia>
+      <ArtDefineTag>ART_DEF_IMPROVEMENT_POLDER</ArtDefineTag>
+      <RequiresFlatlands>false</RequiresFlatlands>
+      <BuildableOnResources>false</BuildableOnResources>
+      <Permanent>false</Permanent>
+      <DestroyedWhenPillaged>false</DestroyedWhenPillaged>
+      <DefenseModifier>25</DefenseModifier>
+	  <Water>true</Water>
+	  <AllowsWalkWater>true</AllowsWalkWater>	  
+      <OutsideBorders>false</OutsideBorders>
+      <PortraitIndex>3</PortraitIndex>
+      <IconAtlas>TERRAIN_IMPROVEMENT_ICON_ATLAS_EXP2</IconAtlas>
+    </Row>
+  </Improvements>
+  
+  <Improvement_ValidTerrains>
+    <Row>
+      <ImprovementType>IMPROVEMENT_ISLAND</ImprovementType>
+      <TerrainType>TERRAIN_COAST</TerrainType>
+    </Row>
+  </Improvement_ValidTerrains>
+</GameData>

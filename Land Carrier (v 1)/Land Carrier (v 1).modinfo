@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="eac2514b-c652-4a04-9c60-07ebff203df3" version="1">
+  <Properties>
+    <Name>Land Carrier</Name>
+    <Teaser>This mod incorporates a land carrier which can be built in your cities and is able to carry air units through land.</Teaser>
+    <Description>This mod incorporates a land carrier which can be built in your cities and is able to carry air units through land.</Description>
+    <Authors>Benjamin Lefebvre</Authors>
+    <HideSetupGame>0</HideSetupGame>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>0</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+    <ReloadAudioSystem>0</ReloadAudioSystem>
+    <ReloadLandmarkSystem>0</ReloadLandmarkSystem>
+    <ReloadStrategicViewSystem>0</ReloadStrategicViewSystem>
+    <ReloadUnitSystem>0</ReloadUnitSystem>
+  </Properties>
+  <Dependencies />
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="6B2043860ED23667E677F95655153868" import="0">LandCarrier.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>LandCarrier.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+</Mod>
